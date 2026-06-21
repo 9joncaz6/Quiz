@@ -1,0 +1,1462 @@
+[
+    {
+        "question": "Quel est le plus long fleuve d’Asie ?",
+        "answers": [
+            "Yangtsé",
+            "Mékong",
+            "Gange",
+            "Indus"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Quel pays possède le plus de volcans actifs ?",
+        "answers": [
+            "Indonésie",
+            "Japon",
+            "États-Unis",
+            "Islande"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Quel est le métal le plus léger ?",
+        "answers": [
+            "Aluminium",
+            "Lithium",
+            "Magnésium",
+            "Titane"
+        ],
+        "correct": 1
+    },
+    {
+        "question": "Quel est le plus grand archipel du monde ?",
+        "answers": [
+            "Philippines",
+            "Indonésie",
+            "Japon",
+            "Maldives"
+        ],
+        "correct": 1
+    },
+    {
+        "question": "Quel est le seul métal liquide à température ambiante ?",
+        "answers": [
+            "Mercure",
+            "Gallium",
+            "Césium",
+            "Brome"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Quel organe produit l’insuline ?",
+        "answers": [
+            "Foie",
+            "Pancréas",
+            "Rate",
+            "Reins"
+        ],
+        "correct": 1
+    },
+    {
+        "question": "Quel gaz compose majoritairement l’atmosphère ?",
+        "answers": [
+            "Oxygène",
+            "Azote",
+            "CO₂",
+            "Argon"
+        ],
+        "correct": 1
+    },
+    {
+        "question": "Quel est le point d’ébullition de l’eau en altitude ?",
+        "answers": [
+            "Il baisse",
+            "Il augmente",
+            "Il reste stable",
+            "Il dépend de l’humidité"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Quel est l’organe le plus lourd du corps humain ?",
+        "answers": [
+            "Foie",
+            "Cerveau",
+            "Poumons",
+            "Peau"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Quel est le gaz responsable de l’effet de serre principal ?",
+        "answers": [
+            "CO₂",
+            "Méthane",
+            "Vapeur d’eau",
+            "Ozone"
+        ],
+        "correct": 2
+    },
+    {
+        "question": "Quel empire a construit Machu Picchu ?",
+        "answers": [
+            "Aztèque",
+            "Inca",
+            "Maya",
+            "Olmèque"
+        ],
+        "correct": 1
+    },
+    {
+        "question": "En quelle année l’URSS s’est-elle effondrée ?",
+        "answers": [
+            "1989",
+            "1991",
+            "1993",
+            "1995"
+        ],
+        "correct": 1
+    },
+    {
+        "question": "Quel pays a inventé la poudre à canon ?",
+        "answers": [
+            "Inde",
+            "Chine",
+            "Arabie",
+            "Japon"
+        ],
+        "correct": 1
+    },
+    {
+        "question": "Quel roi de France a régné le plus longtemps ?",
+        "answers": [
+            "Louis XIV",
+            "Louis XV",
+            "François Ier",
+            "Henri IV"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Quel pays a colonisé le Vietnam ?",
+        "answers": [
+            "Royaume-Uni",
+            "France",
+            "Portugal",
+            "Espagne"
+        ],
+        "correct": 1
+    },
+    {
+        "question": "Quel roman est le plus vendu après la Bible ?",
+        "answers": [
+            "Le Petit Prince",
+            "Don Quichotte",
+            "Harry Potter 1",
+            "Le Seigneur des Anneaux"
+        ],
+        "correct": 1
+    },
+    {
+        "question": "Qui a peint La Nuit étoilée ?",
+        "answers": [
+            "Monet",
+            "Van Gogh",
+            "Gauguin",
+            "Manet"
+        ],
+        "correct": 1
+    },
+    {
+        "question": "Qui a créé Sherlock Holmes ?",
+        "answers": [
+            "Agatha Christie",
+            "Arthur Conan Doyle",
+            "Poe",
+            "Lovecraft"
+        ],
+        "correct": 1
+    },
+    {
+        "question": "Qui a écrit Le Contrat social ?",
+        "answers": [
+            "Voltaire",
+            "Rousseau",
+            "Montesquieu",
+            "Hobbes"
+        ],
+        "correct": 1
+    },
+    {
+        "question": "Quel peintre est associé au cubisme ?",
+        "answers": [
+            "Picasso",
+            "Dali",
+            "Matisse",
+            "Kandinsky"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Quel est le plus grand satellite du système solaire ?",
+        "answers": [
+            "Titan",
+            "Ganymède",
+            "Callisto",
+            "Europe"
+        ],
+        "correct": 1
+    },
+    {
+        "question": "Quelle planète possède la Grande Tache Rouge ?",
+        "answers": [
+            "Jupiter",
+            "Saturne",
+            "Neptune",
+            "Mars"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Quel type d’étoile est le Soleil ?",
+        "answers": [
+            "Naine blanche",
+            "Naine jaune",
+            "Géante rouge",
+            "Supergéante"
+        ],
+        "correct": 1
+    },
+    {
+        "question": "Quelle est la première femme dans l’espace ?",
+        "answers": [
+            "Savitskaya",
+            "Terechkova",
+            "Sally Ride",
+            "Mae Jemison"
+        ],
+        "correct": 1
+    },
+    {
+        "question": "Quel est le nom de notre galaxie ?",
+        "answers": [
+            "Andromède",
+            "Voie lactée",
+            "Sombrero",
+            "Triangulum"
+        ],
+        "correct": 1
+    },
+    {
+        "question": "Quel pays a inventé le papier ?",
+        "answers": [
+            "Égypte",
+            "Chine",
+            "Grèce",
+            "Inde"
+        ],
+        "correct": 1
+    },
+    {
+        "question": "Quel pays a inventé l’imprimerie moderne ?",
+        "answers": [
+            "France",
+            "Allemagne",
+            "Italie",
+            "Chine"
+        ],
+        "correct": 1
+    },
+    {
+        "question": "Quel est le plus ancien alphabet connu ?",
+        "answers": [
+            "Latin",
+            "Phénicien",
+            "Grec",
+            "Araméen"
+        ],
+        "correct": 1
+    },
+    {
+        "question": "Quel pays a inventé les chiffres modernes ?",
+        "answers": [
+            "Grèce",
+            "Inde",
+            "Arabie",
+            "Chine"
+        ],
+        "correct": 1
+    },
+    {
+        "question": "Quel empire a inventé les aqueducs ?",
+        "answers": [
+            "Grec",
+            "Romain",
+            "Égyptien",
+            "Perse"
+        ],
+        "correct": 1
+    },
+    {
+        "question": "Quel pays produit le plus de café ?",
+        "answers": [
+            "Colombie",
+            "Brésil",
+            "Éthiopie",
+            "Vietnam"
+        ],
+        "correct": 1
+    },
+    {
+        "question": "Quel pays consomme le plus de chocolat ?",
+        "answers": [
+            "France",
+            "Suisse",
+            "Allemagne",
+            "États-Unis"
+        ],
+        "correct": 1
+    },
+    {
+        "question": "Quel pays produit le plus de vin ?",
+        "answers": [
+            "France",
+            "Italie",
+            "Espagne",
+            "États-Unis"
+        ],
+        "correct": 1
+    },
+    {
+        "question": "Quel pays exporte le plus de blé ?",
+        "answers": [
+            "États-Unis",
+            "Russie",
+            "Canada",
+            "Ukraine"
+        ],
+        "correct": 1
+    },
+    {
+        "question": "Quel pays possède la plus grande forêt tropicale ?",
+        "answers": [
+            "Congo",
+            "Indonésie",
+            "Brésil",
+            "Pérou"
+        ],
+        "correct": 2
+    },
+    {
+        "question": "Quel est le pH du sang humain ?",
+        "answers": [
+            "6.8",
+            "7.4",
+            "7.8",
+            "8.2"
+        ],
+        "correct": 1
+    },
+    {
+        "question": "Quel est le groupe sanguin le plus rare ?",
+        "answers": [
+            "A-",
+            "AB-",
+            "O-",
+            "B-"
+        ],
+        "correct": 1
+    },
+    {
+        "question": "Quel est le muscle le plus puissant ?",
+        "answers": [
+            "Cœur",
+            "Masséter",
+            "Quadriceps",
+            "Grand fessier"
+        ],
+        "correct": 1
+    },
+    {
+        "question": "Combien de litres de sang contient un adulte ?",
+        "answers": [
+            "3-4 L",
+            "4-5 L",
+            "5-6 L",
+            "6-7 L"
+        ],
+        "correct": 2
+    },
+    {
+        "question": "Quel organe filtre le sang ?",
+        "answers": [
+            "Cœur",
+            "Reins",
+            "Poumons",
+            "Estomac"
+        ],
+        "correct": 1
+    },
+    {
+        "question": "Quel pays possède le plus de prix Nobel ?",
+        "answers": [
+            "États-Unis",
+            "Royaume-Uni",
+            "France",
+            "Allemagne"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Quel pays a inventé le zéro mathématique ?",
+        "answers": [
+            "Grèce",
+            "Inde",
+            "Chine",
+            "Arabie"
+        ],
+        "correct": 1
+    },
+    {
+        "question": "Quel mathématicien a formulé a² + b² = c² ?",
+        "answers": [
+            "Euclide",
+            "Pythagore",
+            "Archimède",
+            "Thalès"
+        ],
+        "correct": 1
+    },
+    {
+        "question": "Quel est le nombre d’or ?",
+        "answers": [
+            "1.414",
+            "1.618",
+            "2.718",
+            "3.141"
+        ],
+        "correct": 1
+    },
+    {
+        "question": "Quel est le plus grand nombre premier connu ?",
+        "answers": [
+            "Plus de 10 millions de chiffres",
+            "Plus de 1 million",
+            "Plus de 100 000",
+            "Plus de 10 000"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Quel pays possède la plus grande zone économique exclusive ?",
+        "answers": [
+            "États-Unis",
+            "France",
+            "Australie",
+            "Chine"
+        ],
+        "correct": 1
+    },
+    {
+        "question": "Quel pays a la plus grande production d’or ?",
+        "answers": [
+            "Chine",
+            "Afrique du Sud",
+            "Australie",
+            "États-Unis"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Quel pays a la plus grande production de pétrole ?",
+        "answers": [
+            "Arabie Saoudite",
+            "États-Unis",
+            "Russie",
+            "Iran"
+        ],
+        "correct": 1
+    },
+    {
+        "question": "Quel pays a la plus grande production de gaz naturel ?",
+        "answers": [
+            "États-Unis",
+            "Russie",
+            "Qatar",
+            "Canada"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Quel pays possède la plus grande flotte marchande ?",
+        "answers": [
+            "Chine",
+            "Grèce",
+            "Japon",
+            "Corée du Sud"
+        ],
+        "correct": 1
+    },
+    {
+        "question": "Quel est le plus grand désert froid ?",
+        "answers": [
+            "Arctique",
+            "Antarctique",
+            "Sibérie",
+            "Groenland"
+        ],
+        "correct": 1
+    },
+    {
+        "question": "Quel est le plus grand lac d’Afrique ?",
+        "answers": [
+            "Victoria",
+            "Tanganyika",
+            "Malawi",
+            "Tchad"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Quel est le plus grand lac d’eau douce du monde ?",
+        "answers": [
+            "Baïkal",
+            "Supérieur",
+            "Caspienne",
+            "Victoria"
+        ],
+        "correct": 2
+    },
+    {
+        "question": "Quel est le plus long fleuve d’Afrique ?",
+        "answers": [
+            "Nil",
+            "Congo",
+            "Niger",
+            "Zambèze"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Quel est le plus long fleuve d’Amérique du Sud ?",
+        "answers": [
+            "Orénoque",
+            "Amazone",
+            "Paraná",
+            "Magdalena"
+        ],
+        "correct": 1
+    },
+    {
+        "question": "Quel pays a inventé le papier-monnaie ?",
+        "answers": [
+            "Chine",
+            "Inde",
+            "Arabie",
+            "Japon"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Quel pays a inventé la boussole ?",
+        "answers": [
+            "Grèce",
+            "Chine",
+            "Égypte",
+            "Inde"
+        ],
+        "correct": 1
+    },
+    {
+        "question": "Quel pays a inventé la soie ?",
+        "answers": [
+            "Inde",
+            "Chine",
+            "Japon",
+            "Corée"
+        ],
+        "correct": 1
+    },
+    {
+        "question": "Quel pays a inventé la porcelaine ?",
+        "answers": [
+            "Chine",
+            "Italie",
+            "France",
+            "Japon"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Quel pays a inventé la poudre noire ?",
+        "answers": [
+            "Chine",
+            "Arabie",
+            "Inde",
+            "Japon"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Quel est le plus grand récif corallien du monde ?",
+        "answers": [
+            "Grande Barrière",
+            "Belize",
+            "Mer Rouge",
+            "Indonésie"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Quel est le plus grand mammifère marin ?",
+        "answers": [
+            "Orque",
+            "Baleine bleue",
+            "Cachalot",
+            "Rorqual"
+        ],
+        "correct": 1
+    },
+    {
+        "question": "Quel est le plus grand oiseau vivant ?",
+        "answers": [
+            "Autruche",
+            "Condor",
+            "Aigle royal",
+            "Émeu"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Quel est le plus grand reptile vivant ?",
+        "answers": [
+            "Crocodile marin",
+            "Anaconda",
+            "Varan",
+            "Python"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Quel est le plus grand poisson ?",
+        "answers": [
+            "Requin blanc",
+            "Requin baleine",
+            "Thon rouge",
+            "Espadon"
+        ],
+        "correct": 1
+    },
+    {
+        "question": "Quel pays a inventé l’algèbre ?",
+        "answers": [
+            "Grèce",
+            "Inde",
+            "Arabie",
+            "Chine"
+        ],
+        "correct": 2
+    },
+    {
+        "question": "Quel mathématicien a inventé le calcul infinitésimal ?",
+        "answers": [
+            "Newton",
+            "Euler",
+            "Gauss",
+            "Descartes"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Quel mathématicien est surnommé le 'Prince des mathématiques' ?",
+        "answers": [
+            "Euler",
+            "Gauss",
+            "Riemann",
+            "Poincaré"
+        ],
+        "correct": 1
+    },
+    {
+        "question": "Quel est le symbole de la constante de Planck ?",
+        "answers": [
+            "h",
+            "c",
+            "G",
+            "k"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Quel est le symbole de la constante gravitationnelle ?",
+        "answers": [
+            "c",
+            "G",
+            "h",
+            "μ"
+        ],
+        "correct": 1
+    },
+    {
+        "question": "Quel pays possède la plus grande population musulmane ?",
+        "answers": [
+            "Arabie Saoudite",
+            "Pakistan",
+            "Indonésie",
+            "Inde"
+        ],
+        "correct": 2
+    },
+    {
+        "question": "Quel pays possède la plus grande population chrétienne ?",
+        "answers": [
+            "Brésil",
+            "États-Unis",
+            "Mexique",
+            "Philippines"
+        ],
+        "correct": 1
+    },
+    {
+        "question": "Quel pays possède la plus grande population hindoue ?",
+        "answers": [
+            "Inde",
+            "Népal",
+            "Bangladesh",
+            "Sri Lanka"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Quel pays possède la plus grande population bouddhiste ?",
+        "answers": [
+            "Thaïlande",
+            "Chine",
+            "Japon",
+            "Birmanie"
+        ],
+        "correct": 1
+    },
+    {
+        "question": "Quel pays possède la plus grande population athée ?",
+        "answers": [
+            "France",
+            "Chine",
+            "Japon",
+            "Allemagne"
+        ],
+        "correct": 1
+    },
+    {
+        "question": "Quel pays a inventé le théâtre ?",
+        "answers": [
+            "Rome",
+            "Grèce",
+            "Égypte",
+            "Inde"
+        ],
+        "correct": 1
+    },
+    {
+        "question": "Quel pays a inventé la démocratie ?",
+        "answers": [
+            "Rome",
+            "Grèce",
+            "France",
+            "Angleterre"
+        ],
+        "correct": 1
+    },
+    {
+        "question": "Quel pays a inventé les Jeux Olympiques ?",
+        "answers": [
+            "Italie",
+            "Grèce",
+            "France",
+            "Égypte"
+        ],
+        "correct": 1
+    },
+    {
+        "question": "Quel pays a inventé la philosophie occidentale ?",
+        "answers": [
+            "Rome",
+            "Grèce",
+            "Égypte",
+            "Perse"
+        ],
+        "correct": 1
+    },
+    {
+        "question": "Quel pays a inventé la tragédie ?",
+        "answers": [
+            "Rome",
+            "Grèce",
+            "Égypte",
+            "Inde"
+        ],
+        "correct": 1
+    },
+    {
+        "question": "Quel est le plus grand désert d’Asie ?",
+        "answers": [
+            "Gobi",
+            "Taklamakan",
+            "Arabie",
+            "Karakoum"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Quel est le plus grand désert d’Afrique ?",
+        "answers": [
+            "Sahara",
+            "Namib",
+            "Kalahari",
+            "Danakil"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Quel est le plus grand désert d’Amérique ?",
+        "answers": [
+            "Atacama",
+            "Sonora",
+            "Patagonie",
+            "Mojave"
+        ],
+        "correct": 2
+    },
+    {
+        "question": "Quel est le plus grand désert d’Europe ?",
+        "answers": [
+            "Tabernas",
+            "Oural",
+            "Islande",
+            "Ukraine"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Quel est le plus grand désert du monde ?",
+        "answers": [
+            "Sahara",
+            "Antarctique",
+            "Arctique",
+            "Gobi"
+        ],
+        "correct": 1
+    },
+    {
+        "question": "Quel pays possède le plus de langues officielles ?",
+        "answers": [
+            "Inde",
+            "Afrique du Sud",
+            "Suisse",
+            "Canada"
+        ],
+        "correct": 1
+    },
+    {
+        "question": "Quel pays possède le plus de langues parlées ?",
+        "answers": [
+            "Inde",
+            "Papouasie-Nouvelle-Guinée",
+            "Indonésie",
+            "Nigeria"
+        ],
+        "correct": 1
+    },
+    {
+        "question": "Quel pays possède le plus de dialectes ?",
+        "answers": [
+            "Chine",
+            "Inde",
+            "Indonésie",
+            "Nigeria"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Quel pays possède la langue la plus difficile selon les linguistes ?",
+        "answers": [
+            "Chinois",
+            "Arabe",
+            "Finnois",
+            "Hongrois"
+        ],
+        "correct": 3
+    },
+    {
+        "question": "Quel pays possède l’alphabet le plus long ?",
+        "answers": [
+            "Thaïlande",
+            "Cambodge",
+            "Russie",
+            "Grèce"
+        ],
+        "correct": 1
+    },
+    {
+        "question": "Quel pays possède la plus grande armée active ?",
+        "answers": [
+            "États-Unis",
+            "Inde",
+            "Chine",
+            "Russie"
+        ],
+        "correct": 2
+    },
+    {
+        "question": "Quel pays possède le plus grand budget militaire ?",
+        "answers": [
+            "Chine",
+            "États-Unis",
+            "Russie",
+            "Inde"
+        ],
+        "correct": 1
+    },
+    {
+        "question": "Quel pays possède la plus grande armée de réserve ?",
+        "answers": [
+            "Chine",
+            "Inde",
+            "Corée du Sud",
+            "États-Unis"
+        ],
+        "correct": 1
+    },
+    {
+        "question": "Quel pays possède la plus grande marine marchande ?",
+        "answers": [
+            "Grèce",
+            "Chine",
+            "Japon",
+            "Singapour"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Quel pays possède la plus grande flotte de pêche ?",
+        "answers": [
+            "Chine",
+            "Japon",
+            "Indonésie",
+            "États-Unis"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Quel pays possède la plus grande production d’acier ?",
+        "answers": [
+            "Chine",
+            "Inde",
+            "États-Unis",
+            "Russie"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Quel est le plus grand désert d’Amérique du Nord ?",
+        "answers": [
+            "Mojave",
+            "Sonora",
+            "Chihuahuan",
+            "Great Basin"
+        ],
+        "correct": 2
+    },
+    {
+        "question": "Quel est le plus grand désert d’Amérique du Sud ?",
+        "answers": [
+            "Atacama",
+            "Patagonie",
+            "Monte",
+            "Sechura"
+        ],
+        "correct": 1
+    },
+    {
+        "question": "Quel est le plus grand désert d’Europe ?",
+        "answers": [
+            "Tabernas",
+            "Islande",
+            "Ukraine",
+            "Sibérie"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Quel est le plus grand désert d’Océanie ?",
+        "answers": [
+            "Simpson",
+            "Gibson",
+            "Great Victoria",
+            "Tanami"
+        ],
+        "correct": 2
+    },
+    {
+        "question": "Quel désert est le plus sec du monde ?",
+        "answers": [
+            "Atacama",
+            "Sahara",
+            "Gobi",
+            "Arabie"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Quel pays possède la plus grande production de cacao ?",
+        "answers": [
+            "Ghana",
+            "Côte d'Ivoire",
+            "Brésil",
+            "Nigéria"
+        ],
+        "correct": 1
+    },
+    {
+        "question": "Quel pays possède la plus grande production de riz ?",
+        "answers": [
+            "Inde",
+            "Chine",
+            "Indonésie",
+            "Bangladesh"
+        ],
+        "correct": 1
+    },
+    {
+        "question": "Quel pays possède la plus grande production de maïs ?",
+        "answers": [
+            "États-Unis",
+            "Brésil",
+            "Chine",
+            "Argentine"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Quel pays possède la plus grande production de soja ?",
+        "answers": [
+            "États-Unis",
+            "Brésil",
+            "Argentine",
+            "Chine"
+        ],
+        "correct": 1
+    },
+    {
+        "question": "Quel pays possède la plus grande production de thé ?",
+        "answers": [
+            "Inde",
+            "Chine",
+            "Sri Lanka",
+            "Kenya"
+        ],
+        "correct": 1
+    },
+    {
+        "question": "Quel est le plus grand volcan actif du monde ?",
+        "answers": [
+            "Mauna Loa",
+            "Etna",
+            "Kilauea",
+            "Fuego"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Quel est le volcan le plus haut du monde ?",
+        "answers": [
+            "Ojos del Salado",
+            "Mauna Kea",
+            "Cotopaxi",
+            "Kilimandjaro"
+        ],
+        "correct": 1
+    },
+    {
+        "question": "Quel est le plus grand supervolcan connu ?",
+        "answers": [
+            "Yellowstone",
+            "Toba",
+            "Taupo",
+            "Aira"
+        ],
+        "correct": 1
+    },
+    {
+        "question": "Quel pays possède le plus de volcans ?",
+        "answers": [
+            "Indonésie",
+            "Japon",
+            "États-Unis",
+            "Islande"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Quel volcan a détruit Pompéi ?",
+        "answers": [
+            "Etna",
+            "Vésuve",
+            "Stromboli",
+            "Vulcano"
+        ],
+        "correct": 1
+    },
+    {
+        "question": "Quel est le plus grand désert de glace ?",
+        "answers": [
+            "Arctique",
+            "Antarctique",
+            "Groenland",
+            "Sibérie"
+        ],
+        "correct": 1
+    },
+    {
+        "question": "Quel est le plus grand glacier du monde ?",
+        "answers": [
+            "Lambert",
+            "Vatnajökull",
+            "Perito Moreno",
+            "Hubbard"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Quel pays possède le plus de glaciers ?",
+        "answers": [
+            "Canada",
+            "Russie",
+            "États-Unis",
+            "Islande"
+        ],
+        "correct": 1
+    },
+    {
+        "question": "Quel est le plus grand iceberg jamais enregistré ?",
+        "answers": [
+            "B-15",
+            "A-68",
+            "Ronne",
+            "Filchner"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Quel océan est le plus froid ?",
+        "answers": [
+            "Arctique",
+            "Antarctique",
+            "Pacifique Nord",
+            "Atlantique Nord"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Quel pays possède la plus grande production d’électricité ?",
+        "answers": [
+            "États-Unis",
+            "Chine",
+            "Inde",
+            "Russie"
+        ],
+        "correct": 1
+    },
+    {
+        "question": "Quel pays possède la plus grande production hydroélectrique ?",
+        "answers": [
+            "Canada",
+            "Chine",
+            "Brésil",
+            "États-Unis"
+        ],
+        "correct": 1
+    },
+    {
+        "question": "Quel pays possède la plus grande production nucléaire ?",
+        "answers": [
+            "France",
+            "États-Unis",
+            "Chine",
+            "Russie"
+        ],
+        "correct": 1
+    },
+    {
+        "question": "Quel pays possède la plus grande production solaire ?",
+        "answers": [
+            "États-Unis",
+            "Chine",
+            "Inde",
+            "Allemagne"
+        ],
+        "correct": 1
+    },
+    {
+        "question": "Quel pays possède la plus grande production éolienne ?",
+        "answers": [
+            "États-Unis",
+            "Chine",
+            "Danemark",
+            "Allemagne"
+        ],
+        "correct": 1
+    },
+    {
+        "question": "Quel est le plus grand océan du monde ?",
+        "answers": [
+            "Atlantique",
+            "Pacifique",
+            "Indien",
+            "Arctique"
+        ],
+        "correct": 1
+    },
+    {
+        "question": "Quel est le plus profond des océans ?",
+        "answers": [
+            "Pacifique",
+            "Atlantique",
+            "Indien",
+            "Arctique"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Quel est le point le plus profond de l’océan ?",
+        "answers": [
+            "Fosse des Mariannes",
+            "Fosse des Tonga",
+            "Fosse du Kermadec",
+            "Fosse du Japon"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Quel est le plus grand courant océanique ?",
+        "answers": [
+            "Gulf Stream",
+            "Courant circumpolaire antarctique",
+            "Kuroshio",
+            "Humboldt"
+        ],
+        "correct": 1
+    },
+    {
+        "question": "Quel océan borde le plus de continents ?",
+        "answers": [
+            "Atlantique",
+            "Pacifique",
+            "Indien",
+            "Arctique"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Quel pays possède la plus grande superficie forestière ?",
+        "answers": [
+            "Brésil",
+            "Canada",
+            "Russie",
+            "États-Unis"
+        ],
+        "correct": 2
+    },
+    {
+        "question": "Quel pays possède la plus grande biodiversité ?",
+        "answers": [
+            "Brésil",
+            "Indonésie",
+            "Congo",
+            "Australie"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Quel pays possède la plus grande savane ?",
+        "answers": [
+            "Kenya",
+            "Tanzanie",
+            "Soudan",
+            "Afrique du Sud"
+        ],
+        "correct": 1
+    },
+    {
+        "question": "Quel pays possède la plus grande toundra ?",
+        "answers": [
+            "Canada",
+            "Russie",
+            "Groenland",
+            "Norvège"
+        ],
+        "correct": 1
+    },
+    {
+        "question": "Quel pays possède la plus grande steppe ?",
+        "answers": [
+            "Mongolie",
+            "Kazakhstan",
+            "Russie",
+            "Chine"
+        ],
+        "correct": 2
+    },
+    {
+        "question": "Quel est le plus grand désert de sel du monde ?",
+        "answers": [
+            "Salar d'Uyuni",
+            "Bonneville",
+            "Atacama",
+            "Makgadikgadi"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Quel est le plus grand canyon du monde ?",
+        "answers": [
+            "Grand Canyon",
+            "Yarlung Tsangpo",
+            "Fish River",
+            "Colca"
+        ],
+        "correct": 1
+    },
+    {
+        "question": "Quel est le plus grand delta du monde ?",
+        "answers": [
+            "Nil",
+            "Gange-Brahmapoutre",
+            "Mékong",
+            "Mississippi"
+        ],
+        "correct": 1
+    },
+    {
+        "question": "Quel est le plus grand marais du monde ?",
+        "answers": [
+            "Pantanal",
+            "Everglades",
+            "Okavango",
+            "Sudd"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Quel est le plus grand archipel habité ?",
+        "answers": [
+            "Indonésie",
+            "Philippines",
+            "Japon",
+            "Caraïbes"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Quel pays possède la plus grande production de cuivre ?",
+        "answers": [
+            "Chili",
+            "Chine",
+            "Pérou",
+            "États-Unis"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Quel pays possède la plus grande production d’argent ?",
+        "answers": [
+            "Mexique",
+            "Pérou",
+            "Chine",
+            "Australie"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Quel pays possède la plus grande production de platine ?",
+        "answers": [
+            "Afrique du Sud",
+            "Russie",
+            "États-Unis",
+            "Canada"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Quel pays possède la plus grande production de diamants ?",
+        "answers": [
+            "Botswana",
+            "Russie",
+            "Canada",
+            "Afrique du Sud"
+        ],
+        "correct": 1
+    },
+    {
+        "question": "Quel pays possède la plus grande production d’uranium ?",
+        "answers": [
+            "Kazakhstan",
+            "Canada",
+            "Australie",
+            "Namibie"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Quel est le plus grand organe interne du corps humain ?",
+        "answers": [
+            "Foie",
+            "Poumons",
+            "Cerveau",
+            "Intestin grêle"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Quel est le plus long os du corps humain ?",
+        "answers": [
+            "Humérus",
+            "Fémur",
+            "Tibia",
+            "Fibula"
+        ],
+        "correct": 1
+    },
+    {
+        "question": "Quel est le plus petit os du corps humain ?",
+        "answers": [
+            "Étrier",
+            "Marteau",
+            "Enclume",
+            "Étrier"
+        ],
+        "correct": 0
+    },
+    {
+        "question": "Quel est le nombre de chromosomes humains ?",
+        "answers": [
+            "42",
+            "44",
+            "46",
+            "48"
+        ],
+        "correct": 2
+    },
+    {
+        "question": "Quel est le pourcentage d’eau dans le corps humain ?",
+        "answers": [
+            "50%",
+            "60%",
+            "70%",
+            "80%"
+        ],
+        "correct": 1
+    }
+]
