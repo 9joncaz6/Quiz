@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Détails du film</title>
+    <link rel="stylesheet" href="../public/css/style.css">
+</head>
+
+<body class="light">
+
+    <header class="header">
+        <div class="header__container">
+            <h1 class="header__logo">🎬 Movie Explorer</h1>
+
+            <nav class="header__nav">
+                <a href="index.html" class="nav__link">Accueil</a>
+                <a href="favoris.html" class="nav__link">Favoris</a>
+                <button id="themeToggle" class="nav__theme-btn">🌙</button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main">
+
+        <nav aria-label="Retour">
+            <a href="index.html" class="back-btn">← Retour</a>
+        </nav>
+
+        <article id="movieDetails" class="details"></article>
+
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 - Movie Explorer | Projet Front-End</p>
+    </footer>
+
+
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <p id="modalMessage"></p>
+            <button id="modalClose">OK</button>
+        </div>
+    </div>
+
+
+
+
+    <!-- CONTROLLER -->
+    <script type="module" src="../controllers/details.js"></script>
+
+    <!-- SCRIPT GLOBAL -->
+    <script src="../public/js/theme.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,381 @@
+/* ------------------------------
+   RESET & BASE
+------------------------------ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Inter", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    transition: background 0.3s, color 0.3s;
+    padding-top: 80px;
+    /* espace pour le header fixe */
+
+    /* LAYOUT POUR FOOTER EN-BAS */
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+
+    /* FOND D'ÉCRAN (MODE CLAIR UNIQUEMENT) */
+    background-image: url("../assets/background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* MODE SOMBRE : PAS D'IMAGE DE FOND */
+body.dark {
+    background-image: none !important;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+    border-radius: 6px;
+}
+
+a {
+    text-decoration: none;
+    color: var(--text);
+}
+
+/* ------------------------------
+   THEMES
+------------------------------ */
+body.light {
+    --bg: #f5f5f5;
+    --bg-secondary: #ffffff;
+    --text: #222;
+    --text-light: #555;
+    --primary: #0077ff;
+    --card-bg: #ffffff;
+    --border: #ddd;
+}
+
+body.dark {
+    --bg: #1a1a1a;
+    --bg-secondary: #222;
+    --text: #f0f0f0;
+    --text-light: #aaa;
+    --primary: #4da3ff;
+    --card-bg: #2a2a2a;
+    --border: #444;
+}
+
+/* ------------------------------
+   HEADER
+------------------------------ */
+.header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: var(--bg-secondary);
+    border-bottom: 1px solid var(--border);
+    z-index: 1000;
+}
+
+.header__container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header__logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.header__nav {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.nav__link {
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--text-light);
+    transition: color 0.2s;
+}
+
+.nav__link:hover {
+    color: var(--primary);
+}
+
+.nav__theme-btn {
+    background: none;
+    border: none;
+    font-size: 1.3rem;
+    cursor: pointer;
+    color: var(--text);
+    transition: transform 0.2s;
+}
+
+.nav__theme-btn:hover {
+    transform: scale(1.2);
+}
+
+/* ------------------------------
+   MAIN LAYOUT
+------------------------------ */
+.main {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 0 20px;
+
+    /* pousse le footer en bas */
+    flex: 1;
+}
+
+/* ------------------------------
+   SEARCH SECTION
+------------------------------ */
+.search__title {
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+}
+
+.search__form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.search__input {
+    flex: 1;
+    padding: 12px 15px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    font-size: 1rem;
+    background: var(--card-bg);
+    color: var(--text);
+}
+
+.search__btn {
+    padding: 12px 20px;
+    background: var(--primary);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background 0.2s;
+}
+
+.search__btn:hover {
+    background: #005fcc;
+}
+
+/* ------------------------------
+   RESULTS GRID
+------------------------------ */
+.results__title {
+    font-size: 1.6rem;
+    margin-bottom: 15px;
+}
+
+.results__grid {
+    display: grid;
+    gap: 20px;
+    grid-template-columns: repeat(4, 1fr);
+}
+
+/* RESPONSIVE */
+@media (max-width: 1200px) {
+    .results__grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 900px) {
+    .results__grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .results__grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ------------------------------
+   MOVIE CARD
+------------------------------ */
+.card {
+    background: var(--card-bg);
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.card h3 {
+    font-size: 1rem;
+    margin: 10px 0 5px;
+}
+
+.card p {
+    font-size: 0.9rem;
+    color: var(--text-light);
+}
+
+.card a {
+    display: inline-block;
+    margin-top: 8px;
+    color: var(--primary);
+    font-weight: 600;
+}
+
+/* ------------------------------
+   DETAILS PAGE
+------------------------------ */
+.back-btn {
+    display: inline-block;
+    margin-bottom: 20px;
+    color: var(--primary);
+    font-weight: 600;
+}
+
+.details {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.details__poster {
+    max-width: 300px;
+}
+
+/* --- EFFET NETFLIX SUR LA DESCRIPTION --- */
+.details__info {
+    background: rgba(0, 0, 0, 0.55);
+    padding: 25px;
+    border-radius: 12px;
+    backdrop-filter: blur(6px);
+}
+
+.details__info h2 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.details__info p,
+.details__info h2 {
+    color: white;
+}
+
+.details__btn {
+    margin-top: 20px;
+    padding: 12px 20px;
+    background: var(--primary);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+/* ------------------------------
+   FAVORITES PAGE
+------------------------------ */
+.favorites__grid {
+    display: grid;
+    gap: 20px;
+    grid-template-columns: repeat(4, 1fr);
+}
+
+@media (max-width: 1200px) {
+    .favorites__grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 900px) {
+    .favorites__grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .favorites__grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.fav-card {
+    background: var(--card-bg);
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+}
+
+.fav-card button {
+    margin-top: 10px;
+    padding: 8px 12px;
+    background: crimson;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* ------------------------------
+   FOOTER
+------------------------------ */
+.footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    color: white;
+    background: rgba(0, 0, 0, 0.6);
+}
+
+/* MODALE */
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    display: none;
+    /* cachée par défaut */
+    justify-content: center;
+    align-items: center;
+    z-index: 2000;
+}
+
+.modal-content {
+    background: rgba(0, 0, 0, 0.75);
+    padding: 25px 30px;
+    border-radius: 12px;
+    color: white;
+    text-align: center;
+    backdrop-filter: blur(6px);
+    min-width: 280px;
+}
+
+#modalClose {
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: var(--primary);
+    border: none;
+    border-radius: 6px;
+    color: white;
+    cursor: pointer;
+    font-weight: 600;
+}
